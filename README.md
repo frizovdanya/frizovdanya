@@ -2,10 +2,9 @@
 
 # даня кодер
 
-**разработка · дизайн · эксперименты**
+**разработка · дизайн**
 
-превращаю идеи в код, изучаю новые технологии  
-и создаю цифровые проекты.
+пишу код ебать
 
 [![telegram](https://img.shields.io/badge/telegram-%40frdanya-e8def8?style=for-the-badge&logo=telegram&logoColor=6750a4&labelColor=f3edf7)](https://t.me/frdanya)
 [![почта](https://img.shields.io/badge/почта-написать-d0e8df?style=for-the-badge&logo=gmail&logoColor=386a5a&labelColor=eff7f2)](mailto:frizovdaniil17@gmail.com)
@@ -16,7 +15,7 @@
 
 ### обо мне
 
-занимаюсь программированием, люблю лаконичные интерфейсы и интересные задачи. исследую разные языки и инструменты, чтобы находить подходящее решение для каждой идеи.
+пишу код и делаю дизайны ебать
 
 ### технологии
 
@@ -44,5 +43,5 @@
 ---
 
 <div align="center">
-<sub>создаю · изучаю · экспериментирую</sub>
+<sub>кодю • дизайню</sub>
 </div>
